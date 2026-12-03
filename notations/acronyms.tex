@@ -486,7 +486,7 @@ The \gls{SOTA} of the \glsShort{optJSSP} includes\scite{H2002PJSSP,SS2018BBOVBCA
 \emph{Low-Autocorrelation Binary Sequences} are bit strings of length~\scale\ whose autocorrelation is as low as possible\scite{M1996ESFLABS,MZB1998ESFLABS,GCF2007AMAFTLABSP,P2013IBABFLABS,MDW2015NESFLLABS,PM2016LABS,BBB2017LABSOIMFARPTAT,BB2018AHAFALABSPWOLAHMF,DBN2020EGOLABS,BB2022CSOLSSBSWHMF,BB2022CSOLSSBSWHMF,D2022NCOBSWHMF}. %
 This means that sub-sequences of any length~$1\leq k <\scale$ should ideally never repeat. %
 The objective function~$\objFun:\{0,1\}^{\scale}\mapsto\naturalNumbersZ$ represents the energy of a bit string~\sespel\ and is subject to minimization. %
-We can define it as~$\objFunb{\sespel}=\sum_{k=1}^{\scale-1}\left(\sum_{i=0}^{\scale-1-k} \arrayIndex{s}{i} \cdot \arrayIndex{s}{i+k}\right)^2$ with~$\arrayIndex{s}{j}=2\arrayIndex{\sespel}{j}-1$. %
+We can define it as~$\objFunb{\sespel}=\sum_{k=1}^{\scale-1}\left(\sum_{i=0}^{\scale-1-k} \arrayIndex{s}{i} \cdot \arrayIndex{s}{i+k}\right)^2$ with~$\arrayIndex{s}{j}=2\arrayIndex{\sespel}{j+1}-1$. %
 Such sequences are needed for communication engineering\scite{MDW2015NESFLLABS,BBB2017LABSOIMFARPTAT,BB2018AHAFALABSPWOLAHMF}, cryptography\scite{MDW2015NESFLLABS,D2022NCOBSWHMF}, as well as modulation pulses in radar and sonar ranging\scite{PM2016LABS}. %
 The \glsShort{optLABS} is \npHard\scite{T2021CNAOTELOTLABSP}. %
 The \gls{SOTA} on \glsShort{optLABS} contains\scite{DBN2020EGOLABS,D2022NCOBSWHMF,MDW2015NESFLLABS,BB2022CSOLSSBSWHMF,BB2018AHAFALABSPWOLAHMF}.%
