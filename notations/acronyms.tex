@@ -59,7 +59,7 @@ An \inQuotes{almost-square} be a rectangle with size~$i\times(i+1)$ with~$i\in\n
 The \emph{almost-squares-in-almost-squares} problem\scite{vdBBMSB2016ASIASSTFI} is a special case of the~\glsShort{optBPP2DrotFree}. %
 Here, almost-square rectangles of sizes $1\times2$, $2\times3$, \dots, $\scale\times(\scale+1)$ must be placed into an almost-square bin without waste. %
 This requires that there exists a natural number~$p\in\naturalNumbersO$ such that~$p(p+1)=\sum_{i=1}^{\scale}i(i+1)$\scite{vdBBMSB2016ASIASSTFI}. %
-There are exacty five \glsShort{optAsqas} instances\scite{vdBBMSB2016ASIASSTFI}, namely with bin sizes~%
+There are exactly five \glsShort{optAsqas} instances\scite{vdBBMSB2016ASIASSTFI}, namely with bin sizes~%
 $1\times2$ for $\scale=1$, $p=1$, %
 $5\times4$ for $\scale=3$, $p=4$, %
 $15\times16$ for $\scale=8$, $p=15$, %
@@ -124,7 +124,7 @@ In the two-dimensional \gls{optBPP}, the goal is to pack rectangles into rectang
 The \glsShort{optBPP2D} is strongly \npHard\scite{LMV2002RAOTDBPP}. %
 The variants of this problem include the \glsShort{optBPP2DnoRotFree}, \glsShort{optBPP2DrotFree}, \glsShort{optBPP2DnoRotGuil}, and \glsShort{optBPP2DrotGuil}\scite{LMV1999HAMAFACOTDBPP,LMV2002RAOTDBPP}. %
 Different objective function for the \glsShort{optBPP2DnoRotFree} and \glsShort{optBPP2DrotFree} are presented in\sbracketCite{ZLWvdBTW2024RLSOT2RBPPWIR}. %
-\glsShortpl{optBPP2D} have many practical applications, including cutting~(wood, glas)\scite{LMV2002RAOTDBPP}, packing~(transportation, warehouse)\scite{LMV2002RAOTDBPP}, and newspaper page layout\scite{SH2008ALOPNP}.%
+\glsShortpl{optBPP2D} have many practical applications, including cutting~(wood, glass)\scite{LMV2002RAOTDBPP}, packing~(transportation, warehouse)\scite{LMV2002RAOTDBPP}, and newspaper page layout\scite{SH2008ALOPNP}.%
 }]{optBPP2D}{2BP}{two-dimensional Bin Packing Problem}%
 %
 %
@@ -228,13 +228,13 @@ A \emph{database system} is the combination of a \gls{db} and a the correspondin
 %
 %
 \newacronym[description={%
-An \emph{evolutionary algorithm} is a \gls{metaheuristic} optimization method that maintains a population of candidate solutions, which undergo selection~(where better solutions are chosen with higher probability) and reproduction~(where mutation and recombination create a new candidate solution from one or two existing ones, repectively)\scite{W2009GOATAA,BFM1997HOEC}.%
+An \emph{evolutionary algorithm} is a \gls{metaheuristic} optimization method that maintains a population of candidate solutions, which undergo selection~(where better solutions are chosen with higher probability) and reproduction~(where mutation and recombination create a new candidate solution from one or two existing ones, respectively)\scite{W2009GOATAA,BFM1997HOEC}.%
 }]{algoEA}{EA}{evolutionary algorithm}%
 %
 %
 \newacronym[description={%
 The \mbox{$(\mu+\lambda)$~EA} is an \glsFull{algoEA} where, in each generation, $\lambda$~offspring solutions are generated from the current population of $\mu$~parent solutions.
-The offspring and parent populations are merged, yielding $\mu+\lambda$~solutions, from which then the best $\mu$~solutions are ratained to form the parent population of the next generation. %
+The offspring and parent populations are merged, yielding $\mu+\lambda$~solutions, from which then the best $\mu$~solutions are retained to form the parent population of the next generation. %
 If the search space is the bit strings of length~\scale, then this algorithm usually applies a mutation operator flipping each bit independently with probability~$1/n$.%
 },sort={(mu+lambda) EA}]{algoEAmpl}{\mbox{$(\mu+\lambda)$~EA}}{\mbox{$(\mu+\lambda)$}~evolutionary algorithm}%
 %
@@ -319,7 +319,7 @@ Learn more at \url{https://sig.sigevo.org/GECCOs}.%
 %
 \newacronym[description={%
 A \emph{Genetic Algorithm} is an \gls{algoEA} usually for bit-string based search spaces\scite{G1989GA,DJ2006ECAUA,W2009GOATAA,BFM1997HOEC,M1996GADSEP,M1998AITGA}~(although many researchers use the terms \glsShort{algoEA} and \glsShort{algoGA} synonymously). %
-It is a population-based \gls{metaheuristic} applying a unary and a binary search operater as well as a selection scheme. %
+It is a population-based \gls{metaheuristic} applying a unary and a binary search operator as well as a selection scheme. %
 The original GA is the \glsFull{algoSGA}, which today is considered outdated. %
 Modern variants are the \gls{algoG2P1GA} and the \gls{algoSAGA} as well as bit-string based \glspl{algoEAmpl}.%
 }]{algoGA}{GA}{Genetic Algorithm}%
@@ -538,7 +538,7 @@ The \ubuntu\ \pgls{OS} releases a new \pgls{LTS} version every two years\scite{C
 %
 \newacronym[description={%
 A \emph{Memetic Algorithm} is an \gls{algoEA} where each new solution is refined by a \gls{algoLS} before it enters the population\scite{W2009GOATAA}. %
-As \glsShort{algoLS}, we can use, e.g., \glsShort{algoRLS}, but \gls{algoTS}\scite{FF1993GHFTQAP,CPL2016AHEATSTJSSP} is maybe a better choise. %
+As \glsShort{algoLS}, we can use, e.g., \glsShort{algoRLS}, but \gls{algoTS}\scite{FF1993GHFTQAP,CPL2016AHEATSTJSSP} is maybe a better choice. %
 Some \gls{SOTA} algorithms in some domains may be classified as \glsShortpl{algoMA}, e.g., \glsFull{algoLKH} basically uses a population that is refined via a local search. %
 \glsShortpl{algoMA} also worked well on the \glsShort{optJSSP}\scite{CPL2016AHEATSTJSSP,H2002PJSSP} and the \glsShort{optTSP}\scite{FF1993GHFTQAP}.%
 }]{algoMA}{MA}{Memetic Algorithm}%
@@ -584,7 +584,7 @@ It encompasses the development and application of problem-solving methods and te
 \newacronym[shortplural={OSes},description={Operating System, the system that runs your computer, see, e.g., \gls{linux}, \gls{microsoftWindows}, \gls{macOS}, and \gls{android}.}]{OS}{OS}{Operating System}%
 %
 %
-\newacronym[shortplural={OSSes},description={Open source software, i.e., software that can freely be used, whose source code is made availabe in the internet, and which is usually developed cooperatively over the internet as well\scite{HNZ2024TVOOSS}. %
+\newacronym[shortplural={OSSes},description={Open source software, i.e., software that can freely be used, whose source code is made available in the internet, and which is usually developed cooperatively over the internet as well\scite{HNZ2024TVOOSS}. %
 Typical examples are \python, \linux, \git, and \postgresql.}]{OSS}{OSS}{open source software}%
 %
 %
@@ -706,7 +706,7 @@ At the time of this writing, \mypy\ does not support this yet\scite{ZDWVSLS2022I
 \newacronym[description={Software Requirements Specification document\scite{S2010DSRSAR,W2004ASOTMFMTQOTRSD,IEEE1998IRPFSRS,ISOIECIEEE2018SASELCPRE}}]{SRS}{SRS}{Software Requirements Specification}%
 %
 %
-\newacronym[shortplural={SSH},description={Secure Shell Transport Layer Protocol, a protocol that provides users a secure way to access computers over an unsecure network\scite{RFC4253,AP2024WWS,BSB2005STSSTDG}.}]{SSH}{SSH}{Secure Shell Transport Layer Protocol}%
+\newacronym[shortplural={SSH},description={Secure Shell Transport Layer Protocol, a protocol that provides users a secure way to access computers over an insecure network\scite{RFC4253,AP2024WWS,BSB2005STSSTDG}.}]{SSH}{SSH}{Secure Shell Transport Layer Protocol}%
 %
 %
 \newacronym[description={%
@@ -751,7 +751,7 @@ As opposed to raster / pixel graphics, they can be scaled seamlessly and without
 They are stored losslessly.}]{SVG}{SVG}{Scalable Vector Graphics}%
 %
 %
-\newacronym[description={Transport Layer Security, a protol for encrypted communication over the internet\scite{RFC8446,DS2024TCID,S2021SCG2HTH}, used by, e.g., \gls{HTTPS}.}]{TLS}{TLS}{Transport Layer Security}%
+\newacronym[description={Transport Layer Security, a protocol for encrypted communication over the internet\scite{RFC8446,DS2024TCID,S2021SCG2HTH}, used by, e.g., \gls{HTTPS}.}]{TLS}{TLS}{Transport Layer Security}%
 %
 %
 \newacronym[description={%
@@ -835,9 +835,9 @@ The most popular distributed VCS is \gls{git}. %
 %
 %
 \newacronym[description={%
-\emph{Variable Neighborhood Descend}; see \gls{algoVNS}. %
+\emph{Variable Neighborhood Descent}; see \gls{algoVNS}. %
 \glsShort{algoVND} in combination with \glsShort{algoGRASP} has been applied to the \gls{optBPP2DnoRotFree} in\sbracketCite{PAVOT2010AHGVAFTATDBP}.%
-}]{algoVND}{VND}{Variable Neighborhood Descend}%
+}]{algoVND}{VND}{Variable Neighborhood Descent}%
 %
 %
 \newacronym[description={%
@@ -878,7 +878,7 @@ It allows you to define elements in the form \xmlil{<myElement myAttr="x">...tex
 Different from \gls{CSV}, elements in XML can be hierarchically nested, like~\textil{<a><b><c>test</c></b><b>bla</b></a>}, and thus easily represent tree structures. %
 XML is one of most-used data interchange formats. %
 To process XML in \python, use the \pythonilIdx{defusedxml} library\scite{PSF:TPPIP:DX0d7d1}, as it protects against several security issues.%
-\optionalRef{fig:xmlexample}{ Another example of an \pgls{XML} ocument is given in \cref{fig:xmlexample}.}%
+\optionalRef{fig:xmlexample}{ Another example of an \pgls{XML} document is given in \cref{fig:xmlexample}.}%
 }]{XML}{XML}{Extensible Markup Language}%
 %
 %

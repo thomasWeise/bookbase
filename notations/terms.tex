@@ -356,7 +356,7 @@ description={%
 The N\nobreakdashes-Queens Problem is a benchmark problem for bit-string based black-box search\scite{DYHWSB2020BDOHWI,ZWWW2026WFFAFTSIFGLS}. %
 The goal is to arrange $N$~queens on an $N\times N$~chessboard so that none can attack the other. %
 The search space has thus dimension~$\scale=N^2$, with each bit standing for a field and encoding whether or not a queen is placed there. %
-The objective function~\objFunb{\sespel} of the minimization variant is~$N - \left(\sum_{i=1}^{{\scale}} \arrayIndex{\sespel}{i}\right) - N \sum_{\xi} \max \left\{ 0, Q_{\xi}(\sespel) - 1 \right\}$ where $Q_{\xi}(\sespel)$ is the number of queens in the horizontal, vertical, or diagonale~$\xi$. %
+The objective function~\objFunb{\sespel} of the minimization variant is~$N - \left(\sum_{i=1}^{{\scale}} \arrayIndex{\sespel}{i}\right) - N \sum_{\xi} \max \left\{ 0, Q_{\xi}(\sespel) - 1 \right\}$ where $Q_{\xi}(\sespel)$ is the number of queens in the horizontal, vertical, or diagonal~$\xi$. %
 The problem is quite epistatic.%
 }}%
 %
@@ -538,7 +538,7 @@ name={server},%
 sort={server},%
 description={%
 In a \gls{clientServerArchitecture}, the \gls{server} is a process that fulfills the requests of the \glspl{client}. %
-It usually waits for incoming communication carring the requests from the \glspl{client}. %
+It usually waits for incoming communication carrying the requests from the \glspl{client}. %
 For each request, it takes the necessary actions, performs the required computations, and then sends a response with the result of the request. %
 Typical examples of \glspl{server} are web servers\scite{C2022HAFTLS} in the internet as well as \glspl{dbms}. %
 It is also common to refer to the computer running the \gls{server} processes as \gls{server} as well, i.e., to call it the \inQuotes{\gls{server} computer}\scite{L2022MUS}.%
