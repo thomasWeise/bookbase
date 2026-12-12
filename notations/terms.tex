@@ -110,7 +110,7 @@ sort={client},%
 description={%
 In a \gls{clientServerArchitecture}, the \gls{client} is a device or process that requests a service from the \gls{server}. %
 It initiates the communication with the \gls{server}, sends a request, and receives the response with the result of the request. %
-Typical examples of \glspl{client} are web browsers in the internet as well as \glspl{client} for \glspl{dbms}, such as \psql.%
+Typical examples of \glspl{client} are web browsers for the Internet as well as \glspl{client} for \glspl{dbms}, such as \psql.%
 }}%
 \protected\gdef\client{\pgls{client}}%
 %
@@ -390,7 +390,7 @@ Different from \gls{optOneMax}, the contribution to the objective value of the b
 The problem is unimodal, i.e., has only a single global optimum and no local optimum. %
 Different from \gls{optOneMax}, it is not separable, i.e., we can optimize each variable separately. %
 The expected runtime of \gls{algoEAopo} on \gls{optLeadingOnes} is in \bigThetab{\scale^2}\scite{DJW2002OTAOTOPOEA}. %
-The average runtime \gls{algoFEAopo} on \gls{optLeadingOnes} seems to be slower by factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^3}\scite{WWLC2021FFAMOAIUBTOTOFV}.%
+The average runtime of \gls{algoFEAopo} on \gls{optLeadingOnes} seems to be slower by a factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^3}\scite{WWLC2021FFAMOAIUBTOTOFV}.%
 }}%
 %
 %
@@ -450,7 +450,7 @@ The objective function~\objFunb{\sespel} of the minimization variant of this pro
 The problem is unimodal, i.e., has only a single global optimum and no local optimum. %
 It is fully separable, i.e., we can optimize each variable separately. %
 The expected runtime of \gls{algoEAopo} on \gls{optOneMax} is in \bigThetab{\scale\ln{\scale}}\scite{DDE2015FBBCTDNGA,M1992HGARWMAH}. %
-The average runtime \gls{algoFEAopo} on \gls{optOneMax} seems to be slower by factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^2\ln{\scale}}\scite{WWLC2021FFAMOAIUBTOTOFV}.%
+The average runtime of \gls{algoFEAopo} on \gls{optOneMax} seems to be slower by a factor proportional to~\scale, i.e., seems to be in~\bigOb{\scale^2\ln{\scale}}\scite{WWLC2021FFAMOAIUBTOTOFV}.%
 }}%
 %
 %
@@ -474,7 +474,7 @@ It is structured exactly like \gls{optJump}, but instead of being deceptive, the
 The objective function~\objFunb{\sespel} of the minimization variant is~${\scale} - \left\lVert \sespel \right\rVert_1$ if~$\left\lVert \sespel \right\rVert_1 = \scale$ or~$\left\lVert \sespel \right\rVert_1 \leq \scale - \omega$ hold, and $\omega$ otherwise, where $\left\lVert \sespel \right\rVert_1 = \sum_{i=1}^{{\scale}} \arrayIndex{\sespel}{i}$. %
 This means that, the larger~$\omega$, the larger the neutral plane around the optimum that an algorithm needs to cross. %
 An \gls{algoEAopo} has an expected runtime of \bigThetab{\scale^{\omega}} on plateaus\scite{AD2018PRAFP}. %
-The average runtime of the \gls{algoFEAopo} on \glspl{optPlateau} is slower by a factor seemingly proportional in~\scale.%
+The average runtime of the \gls{algoFEAopo} on \glspl{optPlateau} is slower by a factor seemingly proportional to~\scale.%
 }}%
 %
 %
@@ -540,7 +540,7 @@ description={%
 In a \gls{clientServerArchitecture}, the \gls{server} is a process that fulfills the requests of the \glspl{client}. %
 It usually waits for incoming communication carrying the requests from the \glspl{client}. %
 For each request, it takes the necessary actions, performs the required computations, and then sends a response with the result of the request. %
-Typical examples of \glspl{server} are web servers\scite{C2022HAFTLS} in the internet as well as \glspl{dbms}. %
+Typical examples of \glspl{server} are web servers\scite{C2022HAFTLS} on the Internet as well as \glspl{dbms}. %
 It is also common to refer to the computer running the \gls{server} processes as \gls{server} as well, i.e., to call it the \inQuotes{\gls{server} computer}\scite{L2022MUS}.%
 }}%
 \protected\gdef\server{\pgls{server}}%

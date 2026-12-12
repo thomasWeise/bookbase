@@ -584,7 +584,7 @@ It encompasses the development and application of problem-solving methods and te
 \newacronym[shortplural={OSes},description={Operating System, the system that runs your computer, see, e.g., \gls{linux}, \gls{microsoftWindows}, \gls{macOS}, and \gls{android}.}]{OS}{OS}{Operating System}%
 %
 %
-\newacronym[shortplural={OSSes},description={Open source software, i.e., software that can freely be used, whose source code is made available in the internet, and which is usually developed cooperatively over the internet as well\scite{HNZ2024TVOOSS}. %
+\newacronym[shortplural={OSSes},description={Open source software, i.e., software that can freely be used, whose source code is made available on the Internet, and which is usually developed cooperatively over the internet as well\scite{HNZ2024TVOOSS}. %
 Typical examples are \python, \linux, \git, and \postgresql.}]{OSS}{OSS}{open source software}%
 %
 %
@@ -599,7 +599,7 @@ You can import it via \pythonil{from numpy.random import PCG64, Generator} and t
 %
 \newacronym[description={%
 The \emph{Portable Document Format}\scite{A2024WDPM,A2008P3DMPDFP1P1} is the format in which provide this book. %
-It is the standard format for the exchange of documents in the internet.%
+It is the standard format for the exchange of documents on the Internet.%
 }]{formatPDF}{PDF}{Portable Document Format}%
 %
 %
@@ -618,7 +618,7 @@ The \emph{Quadratic Assignment Problem} is an optimization problem where the goa
 Such an assignment can be represented as a permutation~\sespel\ of the first \scale~natural numbers, where \arrayIndex{\sespel}{i}~specifies the location where facility~$i$ should be placed. %
 For each \glsShort{optQAP} instance, a distance matrix~\matrixDistance\ is given, where \matrixIndex{\matrixDistance}{a}{b}~specifies the distance from location~$a$ to location~$b$, as well as a flow matrix~\matrixFlow, where \matrixIndex{\matrixFlow}{i}{j}~is the amount of material flowing~(e.g., daily)~from facility~$i$ to facility~$j$. %
 The objective function~\objFunb{\sespel} then rates a permutation~\sespel\ as~$\objFunb{\sespel}=\sum_{i=1}^{\scale}\sum_{j=1}^{\scale} \matrixIndex{\matrixDistance}{\arrayIndex{\sespel}{i}}{\arrayIndex{\sespel}{j}}*\matrixIndex{\matrixFlow}{i}{j}$. %
-The \glsShort{optQAP} is \npComplete\scite{SGA1976PCAP,DPST2006MFHOSATSEAGAACMACS} and even among this problem class, is considered as particularly hard for \glspl{metaheuristic}\scite{LdABNHQ2007ASFTQAP,BAP2015MAFTQAPPAC,S2006ILSFTQAP,BCPP1998TQAP}. %
+The \glsShort{optQAP} is \npHard\scite{SGA1976PCAP,DPST2006MFHOSATSEAGAACMACS} and even among this problem class, is considered as particularly hard for \glspl{metaheuristic}\scite{LdABNHQ2007ASFTQAP,BAP2015MAFTQAPPAC,S2006ILSFTQAP,BCPP1998TQAP}. %
 The \glsShort{optQAP} has applications such as building layout\scite{E1977HLAAQAP,CNTSA2021HLDRAAQAPWGD,KP1978CALD}, keyboard layout\scite{BO1977EVSMQZ}, circuit design\scite{EW1990OSOSTFSM}, wiring\scite{S1961TBWPAPA}, and scheduling\scite{S2011SISBSMSWST}. %
 Typical benchmark instances can be found in~\gls{QAPLib}. %
 \Gls{SOTA} algorithms for the \glsShort{optQAP} include\scite{M2012AIOTITSAFTQAP,BAP2015MAFTQAPPAC,FF1993GHFTQAP,TG1997AMFTQAP,T1991RTSFTQAP,MF1999ACOMATSAACFTQAP}.%
@@ -813,7 +813,7 @@ URLs are subsets of \glspl{URI}.%
 %
 %
 \newacronym[description={%
-A \emph{Uniform Resource Identifier} is an identifier for an abstract or physical resource in the internet\scite{RFC3629}. %
+A \emph{Uniform Resource Identifier} is an identifier for an abstract or physical resource on the Internet\scite{RFC3629}. %
 It can be a \gls{URL}, a name, or both. %
 URIs are supersets of \glspl{URL}. %
 The connection strings of the \postgresql\ \dbms\ are examples of \glspl{URI}.%
